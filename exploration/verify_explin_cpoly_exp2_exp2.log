@@ -1,0 +1,16 @@
+# cmd: cd exploration && python3 verify_explin_cpoly_exp2_exp2.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:40:04 AEDT 2026
+sympy 1.14.0
+admissible per-input patterns (independent exponents, dim V_s = 3): 60
+  POSSIBLE SOLUTION (Groebner != [1]) for pattern [((0, 1, 0), (2, 0, 0)), ((0, 1, 0), (2, 0, 0)), ((0, 1, 0), (2, 0, 0))]
+  POSSIBLE SOLUTION (Groebner != [1]) for pattern [((0, 2, 0), (1, 0, 0)), ((0, 2, 0), (1, 0, 0)), ((0, 2, 0), (1, 0, 0))]
+  POSSIBLE SOLUTION (Groebner != [1]) for pattern [((0, 2, 0), (2, 0, 0)), ((0, 2, 0), (2, 0, 0)), ((0, 2, 0), (2, 0, 0))]
+  POSSIBLE SOLUTION (Groebner != [1]) for pattern [((1, 0, 0), (0, 2, 0)), ((1, 0, 0), (0, 2, 0)), ((1, 0, 0), (0, 2, 0))]
+  POSSIBLE SOLUTION (Groebner != [1]) for pattern [((2, 0, 0), (0, 1, 0)), ((2, 0, 0), (0, 1, 0)), ((2, 0, 0), (0, 1, 0))]
+  POSSIBLE SOLUTION (Groebner != [1]) for pattern [((2, 0, 0), (0, 2, 0)), ((2, 0, 0), (0, 2, 0)), ((2, 0, 0), (0, 2, 0))]
+triples passing the ADD divisor condition: 104
+triples with Groebner basis != [1]: 6
+
+real	0m18.573s
+user	0m18.019s
+sys	0m0.260s
+exit status: 0

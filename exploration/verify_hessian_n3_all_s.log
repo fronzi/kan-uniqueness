@@ -1,0 +1,15 @@
+# cmd: cd exploration && python3 verify_hessian_n3_all_s.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:03 AEDT 2026
+identity (symbolic e): True
+V_p^T = h_p U_p^T M: True
+s=1: Q_s(tau_p)=0 for p!=s: True
+s=1: Q_s not identically 0 (coeffs at rational point): ([4400/3, -5390/3, 550], True)
+s=2: Q_s(tau_p)=0 for p!=s: True
+s=2: Q_s not identically 0 (coeffs at rational point): ([448, -504, 140], True)
+s=3: Q_s(tau_p)=0 for p!=s: True
+s=3: Q_s not identically 0 (coeffs at rational point): ([260, -286, 78], True)
+sympy 1.14.0
+
+real	0m0.990s
+user	0m0.764s
+sys	0m0.099s
+exit status: 0

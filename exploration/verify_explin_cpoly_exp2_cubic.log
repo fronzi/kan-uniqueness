@@ -1,0 +1,9 @@
+# cmd: cd exploration && python3 verify_explin_cpoly_exp2_cubic.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:42 AEDT 2026
+sympy 1.14.0
+patterns 14 [((0, 1), (1, 1)), ((0, 1), (2, 0)), ((0, 2), (1, 0)), ((0, 2), (1, 1)), ((0, 2), (2, 0)), ((1, 0), (0, 2)), ((1, 0), (1, 1)), ((1, 1), (0, 1)), ((1, 1), (0, 2)), ((1, 1), (1, 0)), ((1, 1), (2, 0)), ((2, 0), (0, 1)), ((2, 0), (0, 2)), ((2, 0), (1, 1))]
+triples passing divisor condition: 4 ; with Groebner != [1]: 0
+
+real	0m0.759s
+user	0m0.598s
+sys	0m0.081s
+exit status: 0

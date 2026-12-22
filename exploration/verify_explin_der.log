@@ -1,0 +1,35 @@
+# cmd: cd exploration && python3 verify_explin_der.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:33 AEDT 2026
+sympy 1.14.0
+<1,e^t,e^{2 t}>
+   k = B1*exp(-t) + B2    residual of identity: 0
+<1,e^t,e^{1/2 t}>
+   k = B0*exp(-t/2) + B2    residual of identity: 0
+<1,e^t,e^{-1 t}>
+   k = B2    residual of identity: 0
+<1,e^t,e^{3 t}>
+   k = B2    residual of identity: 0
+<1,e^t,e^{-2 t}>
+   k = B2    residual of identity: 0
+<1,e^t,e^{3/2 t}>
+   k = B2    residual of identity: 0
+<1,e^t,e^{1/3 t}>
+   k = B2    residual of identity: 0
+<1,e^t,e^{sqrt(2) t}>
+   k = B2    residual of identity: 0
+<1,t,e^t>
+   k = B2    residual of identity: 0
+<1,t,t^2>
+   k = B1 + B2*t    residual of identity: 0
+<1,cos t,sin t>
+   k = B2    residual of identity: 0
+<1,e^t,t e^t>
+   k = B2    residual of identity: 0
+<1,e^{t}cos 2t, e^{t} sin 2t>
+   k = B2    residual of identity: 0
+<1,e^{-t}cos t, e^{-t} sin t>
+   k = B2    residual of identity: 0
+
+real	0m6.397s
+user	0m6.142s
+sys	0m0.154s
+exit status: 0

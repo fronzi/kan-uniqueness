@@ -1,0 +1,16 @@
+# cmd: cd exploration && python3 verify_webs_bol_bound.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:09 AEDT 2026
+[PASS] d'=2, N=6: projected relation rank 0 <= bound 0
+[PASS] d'=2, N=8: projected relation rank 0 <= bound 0
+[PASS] d'=3, N=6: projected relation rank 0 <= bound 1
+[PASS] d'=3, N=8: projected relation rank 0 <= bound 1
+[PASS] d'=4, N=6: projected relation rank 0 <= bound 3
+[PASS] d'=4, N=8: projected relation rank 0 <= bound 3
+[PASS] benchmark linear 3-web: rank 1 == 1
+[PASS] benchmark linear 4-web: rank 3 == 3
+
+ALL PASS
+
+real	0m22.975s
+user	0m22.465s
+sys	0m0.269s
+exit status: 0

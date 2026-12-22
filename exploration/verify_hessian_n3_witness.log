@@ -1,0 +1,18 @@
+identity: True
+structure V=hU^TM: True
+det M != 0: True
+h_p nonconstant: True
+mu12 separable: True
+mu12 = detM h1 h2: True
+A4 Wronskian p=1 != 0: True
+A4 Wronskian p=2 != 0: True
+A4 Wronskian p=3 != 0: True
+not gauge: True
+N(tau_p)=h_p P(tau_p): True
+Q_s(tau_p)=0, p!=s: True
+Q_s not identically 0: True
+Q_s degree: 2
+constant at e=(1,2,3): -4
+sympy 1.14.0
+Q_s coefficients at x=(1,3,5), e=(1,2,3) [tau_1=1/2, tau_2=3/5 distinct]: [260, -286, 78] | nonzero: True
+Q_s at that point, factored: 26*(2*rho - 1)*(5*rho - 3) | roots tau_1, tau_2 = [1/2, 3/5]

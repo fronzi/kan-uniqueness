@@ -1,0 +1,20 @@
+name = "kan_theorem_m"
+defaultTargets = ["Mathematician", "KANTheoremM"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0-rc1"
+
+# Library modules Mathematician.KanIdentifiability.{LemmaJ, StageA, Calculus, Theorem2}
+[[lean_lib]]
+name = "Mathematician"
+globs = ["Mathematician.KanIdentifiability.+"]
+
+# The main file, KANTheoremM.lean (Theorem M)
+[[lean_lib]]
+name = "KANTheoremM"

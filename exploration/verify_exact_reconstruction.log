@@ -1,0 +1,105 @@
+sympy 1.14.0 mpmath 1.3.0
+
+====================================================================================================
+LAW I1
+m = 2, n = 4, A = [1, 2], B = [3, 4], x0 = [1, 2, 2, 4], x1 = [1, 2, 4, 10]
+S2 forcing denominators nonzero at x0, x1; K_AA(x1) det = -180/1331
+S3 eigenvalues of M (simple, real): [1/5, 1331/125]
+S4 u^_{q,p}(y), p not in A:
+   q=1: {3: 2/y, 4: 2/y}
+   q=2: {3: y/2, 4: y/2}
+S5a u^_{q,a}(y), a in A:
+   q=1: {1: 2/y, 2: 2/y}
+   q=2: {1: y/2, 2: y/2}
+COMPARE perm (algorithm node -> Theta node): [2, 1]  kappa: [1/2, 4]
+COMPARE u^_{q,p}(y) == u_{perm(q),p}(y)/kappa_q identically in y for all q, p: True
+S6/COMPARE z^_q == (z_perm(q) - z_perm(q)(x0))/kappa_q identically: True
+S9 (E1) exact at 4 points: True;  (E2) exact: True;  COMPARE N^_q == kappa_q Phi'(z): True
+S8/S9 residual |F - sum Phi^_q(z^_q)| at 3 random points (30 digits, evidence): ['0.0', '3.16e-30', '6.31e-30']
+RESULT I1 EXISTS, output in G_0.Theta: True
+
+====================================================================================================
+LAW III2
+m = 2, n = 4, A = [1, 4], B = [2, 3], x0 = [2, 3, 5, 7], x1 = [2, 1/2, 4/3, 7]
+S2 forcing denominators nonzero at x0, x1; K_AA(x1) det = -27/64
+S3 eigenvalues of M (simple, real): [8/675, 8/5]
+S4 u^_{q,p}(y), p not in A:
+   q=1: {2: 3/y, 3: 6/y}
+   q=2: {2: 3/y, 3: -3/y}
+S5a u^_{q,a}(y), a in A:
+   q=1: {1: 0, 4: -6/y}
+   q=2: {1: 3/y, 4: 0}
+COMPARE perm (algorithm node -> Theta node): [2, 1]  kappa: [-1/3, 1/3]
+COMPARE u^_{q,p}(y) == u_{perm(q),p}(y)/kappa_q identically in y for all q, p: True
+S6/COMPARE z^_q == (z_perm(q) - z_perm(q)(x0))/kappa_q identically: True
+S9 (E1) exact at 3 points: True;  (E2) exact: True;  COMPARE N^_q == kappa_q Phi'(z): True
+S8/S9 residual |F - sum Phi^_q(z^_q)| at 3 random points (30 digits, evidence): ['0.0', '4.93e-31', '3.94e-31']
+RESULT III2 EXISTS, output in G_0.Theta: True
+
+====================================================================================================
+LAW III3
+m = 2, n = 4, A = [1, 3], B = [2, 4], x0 = [12, 5, 8, 6], x1 = [12, 9, 8, 15]
+S2 forcing denominators nonzero at x0, x1; K_AA(x1) det = 1024/1842375
+S3 eigenvalues of M (simple, real): [3375/2197, 4913/1000]
+S4 u^_{q,p}(y), p not in A:
+   q=1: {2: y/5, 4: 0}
+   q=2: {2: 0, 4: y/6}
+S5a u^_{q,a}(y), a in A:
+   q=1: {1: y/5, 3: 0}
+   q=2: {1: 0, 3: y/6}
+COMPARE perm (algorithm node -> Theta node): [1, 2]  kappa: [10, 12]
+COMPARE u^_{q,p}(y) == u_{perm(q),p}(y)/kappa_q identically in y for all q, p: True
+S6/COMPARE z^_q == (z_perm(q) - z_perm(q)(x0))/kappa_q identically: True
+S9 (E1) exact at 3 points: True;  (E2) exact: True;  COMPARE N^_q == kappa_q Phi'(z): True
+S8/S9 residual |F - sum Phi^_q(z^_q)| at 3 random points (30 digits, evidence): ['3.16e-30', '3.16e-30', '3.16e-30']
+RESULT III3 EXISTS, output in G_0.Theta: True
+
+====================================================================================================
+LAW I3
+m = 3, n = 6, A = [1, 2, 3], B = [4, 5, 6], x0 = [1, 2, 3, 4, 5, 27], x1 = [1, 2, 3, 4, 6, 31/2]
+S2 forcing denominators nonzero at x0, x1; K_AA(x1) det = -31744/11774546875
+S3 eigenvalues of M (simple, real): [125/512, 274625/636056, 45/31]
+S4 u^_{q,p}(y), p not in A:
+   q=1: {4: y/4, 5: y/4, 6: y/4}
+   q=2: {4: 1, 5: 1, 6: 1}
+   q=3: {4: 4/y, 5: 4/y, 6: 4/y}
+S5a u^_{q,a}(y), a in A:
+   q=1: {1: y/4, 2: y/4, 3: y/4}
+   q=2: {1: 1, 2: 1, 3: 1}
+   q=3: {1: 4/y, 2: 4/y, 3: 4/y}
+COMPARE perm (algorithm node -> Theta node): [1, 3, 2]  kappa: [8, 1, 1/4]
+COMPARE u^_{q,p}(y) == u_{perm(q),p}(y)/kappa_q identically in y for all q, p: True
+S6/COMPARE z^_q == (z_perm(q) - z_perm(q)(x0))/kappa_q identically: True
+S9 (E1) exact at 3 points: True;  (E2) exact: True;  COMPARE N^_q == kappa_q Phi'(z): True
+S8/S9 residual |F - sum Phi^_q(z^_q)| at 3 random points (30 digits, evidence): ['1.21e-27', '1.62e-27', '1.62e-27']
+RESULT I3 EXISTS, output in G_0.Theta: True
+
+====================================================================================================
+LAW II1
+m = 1, n = 4, A = [1], B = [2], x0 = [1, 2, 2, 4], x1 = [1, 2, 4, 10]
+S2 forcing denominators nonzero at x0, x1; K_AA(x1) det = -1/1331
+S3 eigenvalues of M (simple, real): [1331/125]
+S4 u^_{q,p}(y), p not in A:
+   q=1: {2: y/2, 3: y/2, 4: y/2}
+S5a u^_{q,a}(y), a in A:
+   q=1: {1: y/2}
+COMPARE perm (algorithm node -> Theta node): [1]  kappa: [4]
+COMPARE u^_{q,p}(y) == u_{perm(q),p}(y)/kappa_q identically in y for all q, p: True
+S6/COMPARE z^_q == (z_perm(q) - z_perm(q)(x0))/kappa_q identically: True
+S9 (E1) exact at 2 points: True;  (E2) exact: True;  COMPARE N^_q == kappa_q Phi'(z): True
+S8/S9 residual |F - sum Phi^_q(z^_q)| at 3 random points (30 digits, evidence): ['0.0', '0.0', '0.0']
+RESULT II1 EXISTS, output in G_0.Theta: True
+
+====================================================================================================
+S5b demo on III3 (only IND_A used for the A-columns)
+   base rows of P(x0) matched to Theta nodes: [1, 2]
+   y=12: row 1 matched to base row 1, ratio u_{q,1}(y)/u_{q,2}(x0) = 12/5 (truth 12/5)
+   y=12: row 2 matched to base row 2, ratio u_{q,1}(y)/u_{q,3}(x0) = 0 (truth 0)
+   y=21/4: row 1 matched to base row 2, ratio u_{q,1}(y)/u_{q,3}(x0) = 0 (truth 0)
+   y=21/4: row 2 matched to base row 1, ratio u_{q,1}(y)/u_{q,2}(x0) = 21/20 (truth 21/20)
+   y=8/3: row 1 matched to base row 2, ratio u_{q,1}(y)/u_{q,3}(x0) = 0 (truth 0)
+   y=8/3: row 2 matched to base row 1, ratio u_{q,1}(y)/u_{q,2}(x0) = 8/15 (truth 8/15)
+S5b demo correct: True
+
+SUMMARY {'I1': True, 'III2': True, 'III3': True, 'I3': True, 'II1': True, 'S5b': True}
+ALL CHECKS PASSED

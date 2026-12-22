@@ -1,0 +1,13 @@
+# cmd: cd exploration && python3 verify_explin_tensor_steps.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:40 AEDT 2026
+sympy 1.14.0
+MIX-1 [True, True, True, True, True, True, True, True]
+MIX-2c [True, True, True, True]
+MIX-2c without one-slot conditions (expect False somewhere) [False, True, False, True]
+MIX-2m (expect [1]) True
+CAFF-cosh all patterns Groebner [1]: True
+B-cubic forces c = 0: True
+
+real	0m1.990s
+user	0m1.850s
+sys	0m0.081s
+exit status: 0

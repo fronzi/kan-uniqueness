@@ -1,0 +1,23 @@
+# cmd: cd exploration && python3 verify_hessian_steps.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:04 AEDT 2026
+[PASS] H1: d_p d_r Phi(z) = Phi''(z) u_p u_r for p != r (n=4, generic f_p)
+[PASS] CB: det S[{p,q},{r,s}] = alpha beta m_pq m_rs for disjoint pairs
+[PASS] D5: det (S-D)[{1,2,3},{1,4,5}] = -d1 alpha beta m_23 m_45
+[PASS] D5: n=5 trial 0: rank(S-D)<=2 forces D=0 (reduced Groebner basis = [d1, d2, d3, d4, d5])
+[PASS] D5: n=5 trial 1: rank(S-D)<=2 forces D=0 (reduced Groebner basis = [d1, d2, d3, d4, d5])
+[PASS] K4: n=4, S = alpha 11^T + beta rr^T: all 3x3 minors of S - D_K vanish identically in K (3 rational data points; Hessian alone insufficient)
+[PASS] K4: D_K -> 0 as K -> oo
+[PASS] ST: E == k(sigma-rho) identically  =>  N = k I  ([{n11: k, n12: 0, n21: 0, n22: k}])
+[PASS] ST: (sigma-rho)D(sigma) affine for rho=0,1 => D const  ([{c1: 0, c2: 0, c3: 0, c4: 0}])
+[PASS] GR: q_s(rho) has degree <= 2 in rho
+[PASS] GR: binary-form step, sample N0=(2,3), P0=(1,-1): N = t N0, P = t P0  ([{a1: -2*b2, a2: -3*b2, b1: -b2}])
+[PASS] E2E(a): gauge competitor reproduces F
+[PASS] E2E(b): W_A2a z1^2+z2^2 = w1^2+w2^2 (n=4); excluded only by Phi''' != 0 in Lemma H6, first case
+[PASS] E2E(c): n=3 E_mult identity, residual constant = -4
+[PASS] E2E(c): n=3 witness: mu_12 IS separable (d1 d2 log mu_12 = 0); so H3/H4 structure can hold at n=3
+[PASS] E2E(c): n=3 witness satisfies V_p = h_p U_p M with ONE constant M and nonconstant h_p (so at n=3 the proof breaks exactly at H5 Step 1: q_s has only 2 prescribed roots)
+ALL PASS
+
+real	0m3.200s
+user	0m3.014s
+sys	0m0.106s
+exit status: 0

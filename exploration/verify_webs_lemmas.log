@@ -1,0 +1,25 @@
+# cmd: cd exploration && python3 verify_webs_lemmas.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:08 AEDT 2026
+[PASS] L3a: L1 L2 [Psi1(l1)+Psi2(l2)] == 0
+[PASS] L3a: L1 L2 [Phi1(s1)+Phi2(s2)] == M12 M22 Phi1'' + M11 M21 Phi2''
+[PASS] Moebius: d/dR (a+Rb)/(c+Rd) = (bc-ad)/(c+Rd)^2
+[PASS] L5 system det = u11 u21 (u12 u23 - u13 u22)
+[PASS] L1(OD) system det = u13 u23 (u11 u22 - u21 u12)
+[PASS] L5: f12/f13 == (u12 + rho' u22)/(u13 + rho' u23)
+[PASS] L7: det[omega_i^3] = Vandermonde (nonzero for distinct slopes)
+[PASS] L7: any 3 of omega_i^2 independent (3x3 Vandermonde)
+[PASS] W_A2a (rotation, A2 fails) is Case II: rank 2
+[PASS] W_A2b (shear, A2 fails) is Case II: rank 2
+[PASS] W_A4 witness (A4 fails) is Case I: rank 3
+[PASS] prop:emult example is Case I: rank 3
+[PASS] prop:emult example: f12/f13 = (2*z + 1)/(2*y + 1) independent of x1
+[PASS] prop:emult example: e^{phi_2p} = e^{phi_1p} + 1 (k_p = 1, c_p = 1), Phi_q = exp
+[PASS] prop:emult example: f12, f13, f23 nonzero
+[PASS] prop:emult example: planar web in (x,y) pairwise transverse at the test point
+   outer functions there: exp, exp, 2exp, id -> all exponential polynomials, consistent with L8
+
+ALL PASS
+
+real	0m0.730s
+user	0m0.566s
+sys	0m0.089s
+exit status: 0

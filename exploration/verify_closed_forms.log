@@ -1,0 +1,15 @@
+# command: python3 exploration/verify_closed_forms.py ; python 3.10.13 sympy 1.14.0 mpmath 1.3.0 ; 2026-12-22
+FORCE(i) a = 1: forced - true == 0: True
+FORCE(i) a = 2: forced - true == 0: True
+(a) p = 3: K[A,A]^{-1} X[A,p] - V_A^{-1} v_p == 0: True
+(a) p = 4: K[A,A]^{-1} X[A,p] - V_A^{-1} v_p == 0: True
+(b) a = 1: X[A,B]^{-1} K[A,a] - V_B^{-1} v_a == 0: True
+(b) a = 2: X[A,B]^{-1} K[A,a] - V_B^{-1} v_a == 0: True
+Note: (a), (b) are identities between the data (g, off-diagonal X) of any <= 2-node network at one point x and its
+inner derivatives V(x); the closed forms use them at x = x0[p<-y], where V_A (p not in A) resp. V_B (a in A) equal
+the constants V_A(x0_A), V_B(x0_B).  The Hessian diagonal (symbols Hdiag) does not occur.
+(c) identity at x0 on random rational data: True
+LEMMA CLOSED CHECKS: PASS
+real 1.53
+user 1.34
+sys 0.08

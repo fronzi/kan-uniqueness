@@ -1,0 +1,35 @@
+sympy 1.14.0
+
+m = 2, n = 3, lambda = [0, 1], mu = [1/2]
+   eps_lambda = [2, 2], eps_mu = [-4]
+PASS m=2 divided differences sum eps_i nu_i^k = 0 (k<=n-2), 1 (k=n-1), sum nu (k=n)
+PASS m=2 identity sum_i eps_i prod_p (y_p+nu_i) = sum_p y_p + sum_i nu_i
+PASS m=2 F_Theta = F_Xi (exact)
+PASS m=2 (A2): Phi_q''' = eps_lambda_q e^t, all eps_lambda_q != 0
+   Wronskian of 1, phi_{1,p}, ..., phi_{m,p} at y_p = 3/2: 16/225
+PASS m=2 (A4_m): Wronskian nonzero at y_p = 3/2
+PASS m=2 Psi_m'' = 0, every Phi_q'' = eps e^t != 0, every z_q nonconstant
+PASS m=2 (eps_0, eps_1, eps_1/2) = (2, 2, -4)
+PASS m=2 (identity of Proposition "The multiplicative family") = (identity above) / 2
+
+m = 3, n = 5, lambda = [0, 1, 2], mu = [1/2, 3/2]
+   eps_lambda = [2/3, 4, 2/3], eps_mu = [-8/3, -8/3]
+PASS m=3 divided differences sum eps_i nu_i^k = 0 (k<=n-2), 1 (k=n-1), sum nu (k=n)
+PASS m=3 identity sum_i eps_i prod_p (y_p+nu_i) = sum_p y_p + sum_i nu_i
+PASS m=3 F_Theta = F_Xi (exact)
+PASS m=3 (A2): Phi_q''' = eps_lambda_q e^t, all eps_lambda_q != 0
+   Wronskian of 1, phi_{1,p}, ..., phi_{m,p} at y_p = 3/2: 2048/1157625
+PASS m=3 (A4_m): Wronskian nonzero at y_p = 3/2
+PASS m=3 Psi_m'' = 0, every Phi_q'' = eps e^t != 0, every z_q nonconstant
+
+m = 4, n = 7, lambda = [0, 1, 2, 3], mu = [1/2, 3/2, 5/2]
+   eps_lambda = [4/45, 4/3, 4/3, 4/45], eps_mu = [-8/15, -16/9, -8/15]
+PASS m=4 divided differences sum eps_i nu_i^k = 0 (k<=n-2), 1 (k=n-1), sum nu (k=n)
+PASS m=4 identity sum_i eps_i prod_p (y_p+nu_i) = sum_p y_p + sum_i nu_i
+PASS m=4 F_Theta = F_Xi (exact)
+PASS m=4 (A2): Phi_q''' = eps_lambda_q e^t, all eps_lambda_q != 0
+   Wronskian of 1, phi_{1,p}, ..., phi_{m,p} at y_p = 3/2: 1048576/88610405625
+PASS m=4 (A4_m): Wronskian nonzero at y_p = 3/2
+PASS m=4 Psi_m'' = 0, every Phi_q'' = eps e^t != 0, every z_q nonconstant
+
+ALL OK

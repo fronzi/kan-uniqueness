@@ -1,0 +1,8 @@
+# cmd: cd exploration && python3 verify_explin_cpoly_exp2_degenerate.py ; Python 3.10.13 ; sympy 1.14.0 ; Tue Dec 22 17:39:44 AEDT 2026
+sympy 1.14.0 ; per-input items: 74
+mixed triples passing divisor condition: 68 ; Groebner != [1]: 0
+
+real	0m7.058s
+user	0m6.815s
+sys	0m0.131s
+exit status: 0
