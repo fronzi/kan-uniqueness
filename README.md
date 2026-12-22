@@ -6,7 +6,7 @@ This folder contains the scripts, logs and Lean files cited in the paper. The pa
 paths the paper cites (Section S4 of the Supplementary Material, "Code and data", and the sections that cite a script by path).
 Section, theorem and appendix numbers refer to the paper; numbers with the prefix S refer to its Supplementary Material.
 
-Licence: to be chosen.
+Licence: MIT (see `LICENSE`).
 
 ## Software
 
